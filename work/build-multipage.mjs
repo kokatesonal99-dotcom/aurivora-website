@@ -53,7 +53,7 @@ function makePage(page) {
   html = html.replaceAll('style="--pos:${p.pos};--img:${p.img}"', 'style="--pos:${p.pos};--img:${p.img};--sprite-size:${p.single?\'cover\':\'300% 300%\'}"');
   html = html.replace("style=\"--pos:'+p.pos+';--img:'+p.img+'\"", "style=\"--pos:'+p.pos+';--img:'+p.img+';--sprite-size:'+(p.single?'cover':'300% 300%')+'\"");
   if (!html.includes('Licensed performance photograph:')) html = html.replace('Illustrative collection examples, not an inventory claim. Availability and rental details are confirmed by the Aurivora team.', 'Illustrative collection examples, not an inventory claim. Availability and rental details are confirmed by the Aurivora team. Licensed performance photograph: <a href="https://www.pexels.com/photo/young-dancer-performing-traditional-indian-dance-30481580/" target="_blank" rel="noopener">Krishna Photography / Pexels</a>.');
-  html = html.replace('</head>', `<style>@media(max-width:850px) and (min-width:641px){.links,.navright>.btn{display:none}.hamb{display:block}.mobile{position:absolute;top:72px;left:0;right:0;background:var(--ivory);padding:10px 20px;border-bottom:1px solid var(--line)}.mobile.open{display:grid}.mobile a{padding:10px;border-bottom:1px solid var(--line);font-size:9px;text-transform:uppercase}}</style></head>`);
+  html = html.replace('</head>', `<style>@media(max-width:850px) and (min-width:641px){.links,.navright>.btn{display:none}.hamb{display:block}.mobile{position:absolute;top:72px;left:0;right:0;background:var(--ivory);padding:10px 20px;border-bottom:1px solid var(--line)}.mobile.open{display:grid}.mobile a{padding:10px;border-bottom:1px solid var(--line);font-size:9px;text-transform:uppercase}}@media(max-width:640px){.occasion-grid{grid-template-columns:minmax(0,1fr)}}html{overflow-x:clip}</style></head>`);
   return html;
 }
 
@@ -64,3 +64,4 @@ for (const page of Object.keys(routes)) {
 }
 
 console.log('Updated six Aurivora page routes.');
+
