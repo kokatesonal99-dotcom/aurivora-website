@@ -1,0 +1,2055 @@
+{
+  "version": 1,
+  "productArtwork": {
+    "look0": {
+      "id": "look0",
+      "name": "Rajasthan — Bandhani",
+      "category": "Indian Heritage",
+      "description": "A colourful regional ensemble with traditional accents.",
+      "age": "13–17",
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "crop",
+      "position": "50% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative Rajasthani ghagra and turban styling"
+    },
+    "look1": {
+      "id": "look1",
+      "name": "Kerala — Kasavu",
+      "category": "Indian Heritage",
+      "description": "Ivory and gold inspired by Kerala’s graceful traditions.",
+      "age": "13–17",
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "crop",
+      "position": "100% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative Kerala ivory and gold Kasavu styling"
+    },
+    "look2": {
+      "id": "look2",
+      "name": "Punjab — Phulkari",
+      "category": "Indian Heritage",
+      "description": "Bright embroidered textures for a lively performance.",
+      "age": "",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/04/Photograph_of_a_Patiala_Punjabi_woman_in_Phulkari%2C_ca.1900.jpg",
+      "mode": "single",
+      "status": "licensed",
+      "credit": "Photograph of a Patiala Punjabi woman in Phulkari, c. 1900 — Public Domain Mark 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Patiala_Punjabi_woman_in_Phulkari,_ca.1900.jpg",
+      "alt": "Archival photograph of a Punjabi woman wearing Phulkari"
+    },
+    "look3": {
+      "id": "look3",
+      "name": "Gujarat — Garba",
+      "category": "Indian Heritage",
+      "description": "Vibrant festive layers made for dance celebrations.",
+      "age": "13–17",
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "crop",
+      "position": "0% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative Gujarati Garba chaniya choli styling"
+    },
+    "look4": {
+      "id": "look4",
+      "name": "Maharashtra — Lavani",
+      "category": "Indian Heritage",
+      "description": "A stage ready regional look with classic ornaments.",
+      "age": "13–17",
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "crop",
+      "position": "100% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative Maharashtrian nauvari and pheta styling"
+    },
+    "look5": {
+      "id": "look5",
+      "name": "Tamil Nadu — Classical",
+      "category": "Indian Heritage",
+      "description": "Silk inspired dance attire and expressive details.",
+      "age": "13–17",
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "crop",
+      "position": "50% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative Tamil classical silk and temple jewellery styling"
+    },
+    "look6": {
+      "id": "look6",
+      "name": "West Bengal — Festive",
+      "category": "Indian Heritage",
+      "description": "A traditional celebration inspired ensemble.",
+      "age": "13–17",
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "crop",
+      "position": "50% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative Bengali red and white saree and dhoti styling"
+    },
+    "look7": {
+      "id": "look7",
+      "name": "Kashmir — Embroidered",
+      "category": "Indian Heritage",
+      "description": "A richly layered look inspired by regional craft.",
+      "age": "13–17",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Girl_in_Kashmiri_Folk_Dress-_Pheran.jpg/1280px-Girl_in_Kashmiri_Folk_Dress-_Pheran.jpg",
+      "mode": "single",
+      "status": "licensed",
+      "credit": "Girl in Kashmiri Folk Dress—Pheran by Shruti Sinha — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Girl_in_Kashmiri_Folk_Dress-_Pheran.jpg",
+      "alt": "Photograph of a girl wearing a Kashmiri pheran"
+    },
+    "look8": {
+      "id": "look8",
+      "name": "Assam — Bihu",
+      "category": "Indian Heritage",
+      "description": "A Bihu-inspired look with Assamese textiles and dance styling.",
+      "age": "18–22",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bihu_Dance_-_Assamese_Traditional.jpg",
+      "mode": "single",
+      "status": "licensed",
+      "credit": "Bihu Dance—Assamese Traditional by Sanghamitra Bordoloi — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bihu_Dance_-_Assamese_Traditional.jpg",
+      "alt": "Photograph of Assamese Bihu dance attire"
+    },
+    "look9": {
+      "id": "look9",
+      "name": "Northeast India — Festival",
+      "category": "Indian Heritage",
+      "description": "A regional edit for varied Northeast Indian cultural themes.",
+      "age": "",
+      "asset": "aurivora-northeast-india.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "A multi-image collection representing varied Northeast Indian cultural attire"
+    },
+    "look10": {
+      "id": "look10",
+      "name": "Spanish Flamenco",
+      "category": "International",
+      "description": "A dramatic red and black dance inspired look.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No verified Flamenco costume photograph is mapped yet."
+    },
+    "look11": {
+      "id": "look11",
+      "name": "Mexican Fiesta",
+      "category": "International",
+      "description": "Colourful celebration styling for international day.",
+      "age": "18–22",
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "crop",
+      "position": "100% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative Mexican folklórico styling"
+    },
+    "look12": {
+      "id": "look12",
+      "name": "Hawaiian Luau",
+      "category": "International",
+      "description": "Bright floral accents and island inspired styling.",
+      "age": "18–22",
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "crop",
+      "position": "100% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative Hawaiian floral celebration attire"
+    },
+    "look13": {
+      "id": "look13",
+      "name": "Japanese Festival",
+      "category": "International",
+      "description": "A kimono inspired illustrative cultural look.",
+      "age": "18–22",
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "crop",
+      "position": "0% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative Japanese festival kimono styling"
+    },
+    "look14": {
+      "id": "look14",
+      "name": "African Celebration",
+      "category": "International",
+      "description": "A vibrant print inspired ensemble for a global showcase.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "The broad “African” label is too general for a precise visual match. A specific culture and licensed photograph are needed."
+    },
+    "look15": {
+      "id": "look15",
+      "name": "Gulf Thobe and Abaya",
+      "category": "International",
+      "description": "Illustrative Gulf formal attire for a cultural showcase.",
+      "age": "18–22",
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "crop",
+      "position": "50% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative Gulf thobe and abaya styling"
+    },
+    "look16": {
+      "id": "look16",
+      "name": "Scottish Tartan",
+      "category": "International",
+      "description": "A classic tartan inspired look for cultural day.",
+      "age": "18–22",
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "crop",
+      "position": "50% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative Scottish tartan and kilt styling"
+    },
+    "look17": {
+      "id": "look17",
+      "name": "Bollywood Dance",
+      "category": "Dance & Music",
+      "description": "Bright performance wear with a joyful stage presence.",
+      "age": "18–22",
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "50% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative Bollywood-inspired stage dance styling"
+    },
+    "look18": {
+      "id": "look18",
+      "name": "Classical Dance",
+      "category": "Dance & Music",
+      "description": "Traditional inspired styling for graceful movement.",
+      "age": "18–22",
+      "asset": "https://images.pexels.com/photos/30481580/pexels-photo-30481580.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "mode": "single",
+      "status": "licensed",
+      "credit": "Krishna Photography via Pexels",
+      "source": "https://www.pexels.com/photo/young-dancer-performing-traditional-indian-dance-30481580/",
+      "alt": "Licensed photograph of a classical Indian dancer"
+    },
+    "look19": {
+      "id": "look19",
+      "name": "Folk & Fusion",
+      "category": "Dance & Music",
+      "description": "Colourful looks that bring rhythms together.",
+      "age": "",
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "A collection of folk, Bollywood, salsa, Bhangra, hip-hop and contemporary dance looks"
+    },
+    "look20": {
+      "id": "look20",
+      "name": "Salsa",
+      "category": "Dance & Music",
+      "description": "A lively partnered dance inspired performance look.",
+      "age": "18–22",
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "50% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative salsa partner-dance styling"
+    },
+    "look21": {
+      "id": "look21",
+      "name": "Zumba Group Fitness",
+      "category": "Dance & Music",
+      "description": "Energetic contemporary styling for group movement.",
+      "age": "",
+      "asset": "aurivora-college-performers.jpg",
+      "mode": "crop",
+      "position": "50% 50%",
+      "status": "illustrative",
+      "alt": "College group fitness dance rehearsal in comfortable movement wear"
+    },
+    "look22": {
+      "id": "look22",
+      "name": "Mythological Stories",
+      "category": "Characters & Stories",
+      "description": "Ornate stage styling for timeless characters.",
+      "age": "8–12",
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "0% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative mythological stage characters"
+    },
+    "look23": {
+      "id": "look23",
+      "name": "Historical Personalities",
+      "category": "Characters & Stories",
+      "description": "Period inspired pieces for school presentations.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No verified historical character costume is mapped yet."
+    },
+    "look24": {
+      "id": "look24",
+      "name": "Freedom Fighters",
+      "category": "Characters & Stories",
+      "description": "Historical dress themes for national celebrations.",
+      "age": "",
+      "asset": "aurivora-teen-performers.jpg",
+      "mode": "crop",
+      "position": "50% 100%",
+      "status": "illustrative",
+      "alt": "School performers in tricolour Independence Day attire"
+    },
+    "look25": {
+      "id": "look25",
+      "name": "Explorer Character Costume",
+      "category": "Characters & Stories",
+      "description": "An explorer-inspired role-play outfit with a field vest and binoculars.",
+      "age": "8–12",
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "100% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative explorer outfit with binoculars"
+    },
+    "look26": {
+      "id": "look26",
+      "name": "Space Explorer Costume",
+      "category": "Creative Themes",
+      "description": "An astronaut-inspired costume for a space-themed presentation.",
+      "age": "8–12",
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "50% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative astronaut costume"
+    },
+    "look27": {
+      "id": "look27",
+      "name": "Environment Themes",
+      "category": "Creative Themes",
+      "description": "A nature-inspired look for a themed performance.",
+      "age": "8–12",
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "0% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative environment-themed costume with a globe"
+    },
+    "look28": {
+      "id": "look28",
+      "name": "Retro Disco",
+      "category": "Creative Themes",
+      "description": "A playful vintage-inspired stage look.",
+      "age": "13–17",
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "100% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative retro disco outfits"
+    },
+    "look29": {
+      "id": "look29",
+      "name": "Temple Jewellery Set",
+      "category": "Jewellery & Accessories",
+      "description": "Statement necklace and earring styling for stage.",
+      "age": "",
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "0% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative temple jewellery set photographed as a product arrangement"
+    },
+    "look30": {
+      "id": "look30",
+      "name": "Crowns & Headpieces",
+      "category": "Jewellery & Accessories",
+      "description": "Finishing touches to complete a character look.",
+      "age": "",
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "100% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative ornate crown and headpiece"
+    },
+    "look31": {
+      "id": "look31",
+      "name": "Regional Ornaments",
+      "category": "Jewellery & Accessories",
+      "description": "Traditional inspired jewellery and performance accents.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No close-up photograph of the named regional ornaments is mapped yet."
+    },
+    "look32": {
+      "id": "look32",
+      "name": "Turbans and Dupattas",
+      "category": "Jewellery & Accessories",
+      "description": "A turban and dupatta styling selection for performance outfits.",
+      "age": "",
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "50% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative turban and embroidered dupatta product styling"
+    },
+    "look33": {
+      "id": "look33",
+      "name": "Teen Regional Folk Ensemble",
+      "category": "Indian Heritage",
+      "description": "Regional costume styling for older school performers.",
+      "age": "",
+      "asset": "aurivora-teen-performers.jpg",
+      "mode": "crop",
+      "position": "0% 0%",
+      "status": "illustrative",
+      "alt": "Teen performers in regional Indian folk costumes"
+    },
+    "look34": {
+      "id": "look34",
+      "name": "College Indian Ethnic Fusion",
+      "category": "Indian Heritage",
+      "description": "A contemporary regional-inspired look for college stages.",
+      "age": "",
+      "asset": "aurivora-college-performers.jpg",
+      "mode": "crop",
+      "position": "0% 0%",
+      "status": "illustrative",
+      "alt": "College ensemble performing in Indian ethnic fusion costumes"
+    },
+    "look35": {
+      "id": "look35",
+      "name": "Teen Mexican Folklorico",
+      "category": "International",
+      "description": "A colourful cultural performance look for teen groups.",
+      "age": "",
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "crop",
+      "position": "100% 0%",
+      "status": "illustrative",
+      "alt": "Young performers in Mexican folklórico costumes"
+    },
+    "look36": {
+      "id": "look36",
+      "name": "College Global Showcase",
+      "category": "International",
+      "description": "Young adult cultural costumes for college festivals.",
+      "age": "",
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "A collection of costumes from Japanese, Scottish, Mexican, Gulf, Hawaiian and Alpine cultural traditions"
+    },
+    "look37": {
+      "id": "look37",
+      "name": "Teen Contemporary Dance",
+      "category": "Dance & Music",
+      "description": "Movement-led stage styling for teen performers.",
+      "age": "",
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "100% 50%",
+      "status": "illustrative",
+      "alt": "Young performers in contemporary dance costumes"
+    },
+    "look38": {
+      "id": "look38",
+      "name": "College Fashion Show Fusion",
+      "category": "Creative Themes",
+      "description": "Runway-ready Indo-western styling for college events.",
+      "age": "18–22",
+      "asset": "aurivora-college-performers.jpg",
+      "mode": "crop",
+      "position": "100% 0%",
+      "status": "illustrative",
+      "alt": "College runway presentation styling"
+    },
+    "look39": {
+      "id": "look39",
+      "name": "Alpine Folk Dress",
+      "category": "International",
+      "description": "Illustrative dirndl and lederhosen styling for a Central European folk theme.",
+      "age": "18–22",
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "crop",
+      "position": "0% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative Central European Alpine dirndl and lederhosen"
+    },
+    "look40": {
+      "id": "look40",
+      "name": "Western Classic",
+      "category": "International",
+      "description": "Classic Western looks for a school or college theme.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No image clearly matches the Western Classic costume label."
+    },
+    "look41": {
+      "id": "look41",
+      "name": "Folk Dance Ensemble",
+      "category": "Dance & Music",
+      "description": "Costume examples for folk dance groups.",
+      "age": "18–22",
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "0% 100%",
+      "status": "illustrative",
+      "alt": "Folk dance ensemble performing Bhangra"
+    },
+    "look42": {
+      "id": "look42",
+      "name": "Disco Group Looks",
+      "category": "Dance & Music",
+      "description": "Retro-inspired looks for disco and dance themes.",
+      "age": "18–22",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "The verified Retro Disco product already uses the available matching image; a distinct image for this item is pending."
+    },
+    "look43": {
+      "id": "look43",
+      "name": "Contemporary Dance",
+      "category": "Dance & Music",
+      "description": "Movement-friendly looks for contemporary performance.",
+      "age": "18–22",
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "100% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative contemporary dance movement and clothing"
+    },
+    "look44": {
+      "id": "look44",
+      "name": "Fusion Dance",
+      "category": "Dance & Music",
+      "description": "Blended regional and modern performance styling.",
+      "age": "",
+      "asset": "aurivora-college-performers.jpg",
+      "mode": "crop",
+      "position": "0% 0%",
+      "status": "illustrative",
+      "alt": "College group performing Indian ethnic fusion dance"
+    },
+    "look45": {
+      "id": "look45",
+      "name": "Zumba Performance Wear",
+      "category": "Dance & Music",
+      "description": "Comfortable performance looks for group movement.",
+      "age": "",
+      "asset": "aurivora-college-performers.jpg",
+      "mode": "crop",
+      "position": "50% 50%",
+      "status": "illustrative",
+      "alt": "Group fitness dancers in rehearsal clothing"
+    },
+    "look46": {
+      "id": "look46",
+      "name": "Hip Hop Dance",
+      "category": "Dance & Music",
+      "description": "Layered street-inspired styles for a dance crew.",
+      "age": "18–22",
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "0% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative hip-hop dance clothing and crew performance"
+    },
+    "look47": {
+      "id": "look47",
+      "name": "Fairy Tale Characters",
+      "category": "Characters & Stories",
+      "description": "Storybook looks for school performances.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No verified fairy-tale character photograph is mapped yet."
+    },
+    "look48": {
+      "id": "look48",
+      "name": "Superhero Characters",
+      "category": "Characters & Stories",
+      "description": "Imaginative character looks for theme events.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No verified superhero costume photograph is mapped yet."
+    },
+    "look49": {
+      "id": "look49",
+      "name": "Profession Costumes",
+      "category": "Characters & Stories",
+      "description": "Costume ideas for role-play and presentations.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "The profession costume category needs a specific role before a matching image can be selected."
+    },
+    "look50": {
+      "id": "look50",
+      "name": "Futuristic Themes",
+      "category": "Creative Themes",
+      "description": "Futuristic styling for a school or college showcase.",
+      "age": "",
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "50% 100%",
+      "status": "illustrative",
+      "alt": "Astronaut costume for a futuristic school theme"
+    },
+    "look51": {
+      "id": "look51",
+      "name": "Seasonal Celebrations",
+      "category": "Creative Themes",
+      "description": "Looks for seasonal stage programmes.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No verified seasonal celebration costume photograph is mapped yet."
+    },
+    "look52": {
+      "id": "look52",
+      "name": "School Theme Costumes",
+      "category": "Creative Themes",
+      "description": "Creative ideas for school theme events.",
+      "age": "",
+      "asset": "aurivora-teen-performers.jpg",
+      "mode": "crop",
+      "position": "50% 50%",
+      "status": "illustrative",
+      "alt": "School performers presenting a classroom drama"
+    },
+    "look53": {
+      "id": "look53",
+      "name": "Antique Jewellery Set",
+      "category": "Jewellery & Accessories",
+      "description": "Antique-inspired stage jewellery styling.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No photo shows the named antique jewellery as the primary subject."
+    },
+    "look54": {
+      "id": "look54",
+      "name": "Bangles Set",
+      "category": "Jewellery & Accessories",
+      "description": "Bangles to complete a performance look.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No close-up image shows bangles as the primary subject."
+    },
+    "look55": {
+      "id": "look55",
+      "name": "Necklace Set",
+      "category": "Jewellery & Accessories",
+      "description": "Necklace styling for cultural stage outfits.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No close-up image shows a necklace set as the primary subject."
+    },
+    "look56": {
+      "id": "look56",
+      "name": "Earrings Set",
+      "category": "Jewellery & Accessories",
+      "description": "Earring examples for performance looks.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No close-up image shows earrings as the primary subject."
+    },
+    "look57": {
+      "id": "look57",
+      "name": "Anklets",
+      "category": "Jewellery & Accessories",
+      "description": "Anklets for dance and cultural styling.",
+      "age": "",
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No close-up image shows anklets as the primary subject."
+    }
+  },
+  "occasionArtwork": {
+    "School Annual Functions": {
+      "asset": "aurivora-teen-performers.jpg",
+      "mode": "crop",
+      "position": "50% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative school-age flag-day performance"
+    },
+    "College Festivals": {
+      "asset": "aurivora-college-festival.jpg",
+      "mode": "single",
+      "status": "illustrative",
+      "alt": "College students in event attire at a campus performance"
+    },
+    "Cultural Days": {
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative multi-region Indian performance collection"
+    },
+    "International Days": {
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative international cultural attire collection"
+    },
+    "Dance Performances": {
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative dance and music collection"
+    },
+    "Fancy Dress Competitions": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative character and theme costumes"
+    },
+    "Traditional Celebrations": {
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative Indian regional attire collection"
+    },
+    "Theme Events": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative creative theme costumes"
+    },
+    "Annual Day": {
+      "asset": "aurivora-teen-performers.jpg",
+      "mode": "crop",
+      "position": "50% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative school-age stage performance"
+    },
+    "Fancy Dress": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "0% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative mythological role-play costumes"
+    },
+    "Independence Day": {
+      "asset": "aurivora-teen-performers.jpg",
+      "mode": "crop",
+      "position": "50% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative school flag-day attire"
+    },
+    "Republic Day": {
+      "asset": "aurivora-teen-performers.jpg",
+      "mode": "crop",
+      "position": "50% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative school flag-day attire"
+    },
+    "Cultural Day": {
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative Indian regional attire collection"
+    },
+    "Traditional Day": {
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative Indian regional attire collection"
+    },
+    "Theme Day": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative theme and role-play costumes"
+    },
+    "International Day": {
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative international cultural attire collection"
+    },
+    "Cultural Festivals": {
+      "asset": "aurivora-college-performers.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative college stage and performance collection"
+    },
+    "Fashion Shows": {
+      "asset": "aurivora-college-performers.jpg",
+      "mode": "crop",
+      "position": "100% 0%",
+      "status": "illustrative",
+      "alt": "College runway presentation styling"
+    },
+    "Bollywood Events": {
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "50% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative Bollywood-inspired dance styling"
+    },
+    "International Theme Events": {
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative international cultural attire collection"
+    },
+    "Dance Competitions": {
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "sheet",
+      "status": "illustrative",
+      "alt": "Illustrative dance and music performance collection"
+    },
+    "Classical Dance": {
+      "asset": "https://images.pexels.com/photos/30481580/pexels-photo-30481580.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "mode": "single",
+      "status": "licensed",
+      "credit": "Krishna Photography via Pexels",
+      "source": "https://www.pexels.com/photo/young-dancer-performing-traditional-indian-dance-30481580/"
+    },
+    "Folk Dance": {
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bihu_Dance_-_Assamese_Traditional.jpg",
+      "mode": "single",
+      "status": "licensed",
+      "credit": "Bihu Dance—Assamese Traditional by Sanghamitra Bordoloi — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bihu_Dance_-_Assamese_Traditional.jpg"
+    },
+    "Bollywood": {
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "50% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative Bollywood-inspired dance styling"
+    },
+    "Salsa": {
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "50% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative salsa partner-dance styling"
+    },
+    "Zumba": {
+      "asset": "aurivora-college-performers.jpg",
+      "mode": "crop",
+      "position": "50% 50%",
+      "status": "illustrative",
+      "alt": "Group fitness dancers in rehearsal clothing"
+    },
+    "Hip Hop": {
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "0% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative hip-hop dance crew styling"
+    },
+    "Contemporary": {
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "crop",
+      "position": "100% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative contemporary dance movement and clothing"
+    },
+    "Fusion Dance": {
+      "asset": "aurivora-college-performers.jpg",
+      "mode": "crop",
+      "position": "0% 0%",
+      "status": "illustrative",
+      "alt": "College group performing Indian ethnic fusion dance"
+    },
+    "Disco and Retro": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "100% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative retro dance styling"
+    },
+    "Mythological Themes": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "0% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative mythological stage characters"
+    },
+    "Historical Characters": {
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No verified historical character costume photograph is mapped yet."
+    },
+    "Freedom Fighters": {
+      "asset": "aurivora-teen-performers.jpg",
+      "mode": "crop",
+      "position": "50% 100%",
+      "status": "illustrative",
+      "alt": "School performers in tricolour Independence Day attire"
+    },
+    "Profession-Based Themes": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "100% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative explorer role-play outfit"
+    },
+    "Fairy Tales": {
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No verified fairy-tale costume photograph is mapped yet."
+    },
+    "Superheroes": {
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No verified superhero costume photograph is mapped yet."
+    },
+    "Seasonal Celebrations": {
+      "asset": null,
+      "mode": "pending",
+      "status": "pending",
+      "reason": "No verified seasonal celebration costume photograph is mapped yet."
+    }
+  },
+  "categoryTiles": {
+    "Indian Cultural Heritage": {
+      "asset": "aurivora-indian-regions.jpg",
+      "mode": "sheet",
+      "position": "center"
+    },
+    "International Cultures": {
+      "asset": "aurivora-world-cultures.jpg",
+      "mode": "sheet",
+      "position": "center"
+    },
+    "Dance & Music": {
+      "asset": "aurivora-dance-jewellery-themes.jpg",
+      "mode": "sheet",
+      "position": "center"
+    },
+    "Characters & Stories": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "0% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative mythological character costumes"
+    },
+    "Creative Themes": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "50% 100%",
+      "status": "illustrative",
+      "alt": "Illustrative science and space theme costumes"
+    },
+    "Jewellery & Accessories": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "0% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative jewellery product arrangement"
+    }
+  },
+  "ageTiles": {
+    "5–7": {
+      "asset": "aurivora-hero-ages.jpg",
+      "mode": "single",
+      "position": "center",
+      "status": "illustrative"
+    },
+    "8–12": {
+      "asset": "aurivora-accessories-characters-dance.jpg",
+      "mode": "crop",
+      "position": "0% 50%",
+      "status": "illustrative",
+      "alt": "Illustrative school-age character costumes"
+    },
+    "13–17": {
+      "asset": "aurivora-teen-performers.jpg",
+      "mode": "crop",
+      "position": "0% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative teen performers"
+    },
+    "18–22": {
+      "asset": "aurivora-college-performers.jpg",
+      "mode": "crop",
+      "position": "0% 0%",
+      "status": "illustrative",
+      "alt": "Illustrative college performers"
+    }
+  },
+  "credits": [
+    {
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/04/Photograph_of_a_Patiala_Punjabi_woman_in_Phulkari%2C_ca.1900.jpg",
+      "mode": "single",
+      "status": "licensed",
+      "credit": "Photograph of a Patiala Punjabi woman in Phulkari, c. 1900 — Public Domain Mark 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Patiala_Punjabi_woman_in_Phulkari,_ca.1900.jpg"
+    },
+    {
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Girl_in_Kashmiri_Folk_Dress-_Pheran.jpg/1280px-Girl_in_Kashmiri_Folk_Dress-_Pheran.jpg",
+      "mode": "single",
+      "status": "licensed",
+      "credit": "Girl in Kashmiri Folk Dress—Pheran by Shruti Sinha — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Girl_in_Kashmiri_Folk_Dress-_Pheran.jpg"
+    },
+    {
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bihu_Dance_-_Assamese_Traditional.jpg",
+      "mode": "single",
+      "status": "licensed",
+      "credit": "Bihu Dance—Assamese Traditional by Sanghamitra Bordoloi — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bihu_Dance_-_Assamese_Traditional.jpg"
+    },
+    {
+      "asset": "https://images.pexels.com/photos/30481580/pexels-photo-30481580.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "mode": "single",
+      "status": "licensed",
+      "credit": "Krishna Photography via Pexels",
+      "source": "https://www.pexels.com/photo/young-dancer-performing-traditional-indian-dance-30481580/"
+    }
+  ],
+  "pageImages": {
+    "Home hero": {
+      "asset": "aurivora-hero-ages.jpg",
+      "alt": "Mixed-age performers in varied Indian performance costumes."
+    },
+    "Home occasion cards": {
+      "School Annual Functions": {
+        "asset": "aurivora-teen-performers.jpg",
+        "mode": "crop",
+        "position": "50% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative school-age flag-day performance"
+      },
+      "College Festivals": {
+        "asset": "aurivora-college-festival.jpg",
+        "mode": "single",
+        "status": "illustrative",
+        "alt": "College students in event attire at a campus performance"
+      },
+      "Cultural Days": {
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative multi-region Indian performance collection"
+      },
+      "International Days": {
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative international cultural attire collection"
+      },
+      "Dance Performances": {
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative dance and music collection"
+      },
+      "Fancy Dress Competitions": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative character and theme costumes"
+      },
+      "Traditional Celebrations": {
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative Indian regional attire collection"
+      },
+      "Theme Events": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative creative theme costumes"
+      },
+      "Annual Day": {
+        "asset": "aurivora-teen-performers.jpg",
+        "mode": "crop",
+        "position": "50% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative school-age stage performance"
+      },
+      "Fancy Dress": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "0% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative mythological role-play costumes"
+      },
+      "Independence Day": {
+        "asset": "aurivora-teen-performers.jpg",
+        "mode": "crop",
+        "position": "50% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative school flag-day attire"
+      },
+      "Republic Day": {
+        "asset": "aurivora-teen-performers.jpg",
+        "mode": "crop",
+        "position": "50% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative school flag-day attire"
+      },
+      "Cultural Day": {
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative Indian regional attire collection"
+      },
+      "Traditional Day": {
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative Indian regional attire collection"
+      },
+      "Theme Day": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative theme and role-play costumes"
+      },
+      "International Day": {
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative international cultural attire collection"
+      },
+      "Cultural Festivals": {
+        "asset": "aurivora-college-performers.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative college stage and performance collection"
+      },
+      "Fashion Shows": {
+        "asset": "aurivora-college-performers.jpg",
+        "mode": "crop",
+        "position": "100% 0%",
+        "status": "illustrative",
+        "alt": "College runway presentation styling"
+      },
+      "Bollywood Events": {
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "50% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative Bollywood-inspired dance styling"
+      },
+      "International Theme Events": {
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative international cultural attire collection"
+      },
+      "Dance Competitions": {
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "Illustrative dance and music performance collection"
+      },
+      "Classical Dance": {
+        "asset": "https://images.pexels.com/photos/30481580/pexels-photo-30481580.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        "mode": "single",
+        "status": "licensed",
+        "credit": "Krishna Photography via Pexels",
+        "source": "https://www.pexels.com/photo/young-dancer-performing-traditional-indian-dance-30481580/"
+      },
+      "Folk Dance": {
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bihu_Dance_-_Assamese_Traditional.jpg",
+        "mode": "single",
+        "status": "licensed",
+        "credit": "Bihu Dance—Assamese Traditional by Sanghamitra Bordoloi — CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bihu_Dance_-_Assamese_Traditional.jpg"
+      },
+      "Bollywood": {
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "50% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative Bollywood-inspired dance styling"
+      },
+      "Salsa": {
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "50% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative salsa partner-dance styling"
+      },
+      "Zumba": {
+        "asset": "aurivora-college-performers.jpg",
+        "mode": "crop",
+        "position": "50% 50%",
+        "status": "illustrative",
+        "alt": "Group fitness dancers in rehearsal clothing"
+      },
+      "Hip Hop": {
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "0% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative hip-hop dance crew styling"
+      },
+      "Contemporary": {
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "100% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative contemporary dance movement and clothing"
+      },
+      "Fusion Dance": {
+        "asset": "aurivora-college-performers.jpg",
+        "mode": "crop",
+        "position": "0% 0%",
+        "status": "illustrative",
+        "alt": "College group performing Indian ethnic fusion dance"
+      },
+      "Disco and Retro": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "100% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative retro dance styling"
+      },
+      "Mythological Themes": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "0% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative mythological stage characters"
+      },
+      "Historical Characters": {
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No verified historical character costume photograph is mapped yet."
+      },
+      "Freedom Fighters": {
+        "asset": "aurivora-teen-performers.jpg",
+        "mode": "crop",
+        "position": "50% 100%",
+        "status": "illustrative",
+        "alt": "School performers in tricolour Independence Day attire"
+      },
+      "Profession-Based Themes": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "100% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative explorer role-play outfit"
+      },
+      "Fairy Tales": {
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No verified fairy-tale costume photograph is mapped yet."
+      },
+      "Superheroes": {
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No verified superhero costume photograph is mapped yet."
+      },
+      "Seasonal Celebrations": {
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No verified seasonal celebration costume photograph is mapped yet."
+      }
+    },
+    "Home collection category tiles": {
+      "Indian Cultural Heritage": {
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "sheet",
+        "position": "center"
+      },
+      "International Cultures": {
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "sheet",
+        "position": "center"
+      },
+      "Dance & Music": {
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "sheet",
+        "position": "center"
+      },
+      "Characters & Stories": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "0% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative mythological character costumes"
+      },
+      "Creative Themes": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "50% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative science and space theme costumes"
+      },
+      "Jewellery & Accessories": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "0% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative jewellery product arrangement"
+      }
+    },
+    "Home age group cards": {
+      "5–7": {
+        "asset": "aurivora-hero-ages.jpg",
+        "mode": "single",
+        "position": "center",
+        "status": "illustrative"
+      },
+      "8–12": {
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "0% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative school-age character costumes"
+      },
+      "13–17": {
+        "asset": "aurivora-teen-performers.jpg",
+        "mode": "crop",
+        "position": "0% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative teen performers"
+      },
+      "18–22": {
+        "asset": "aurivora-college-performers.jpg",
+        "mode": "crop",
+        "position": "0% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative college performers"
+      }
+    },
+    "Home featured collection cards": [
+      "look25",
+      "look0",
+      "look33",
+      "look34",
+      "look11",
+      "look36",
+      "look29",
+      "look38"
+    ],
+    "Institution college festival feature": {
+      "asset": "aurivora-college-festival.jpg",
+      "alt": "College students in event attire at a campus performance."
+    },
+    "Institution school event feature": {
+      "asset": "aurivora-teen-performers.jpg",
+      "position": "50% 100%",
+      "alt": "School-age performers at a flag-day stage event."
+    },
+    "Contact parent and performer banner": {
+      "asset": "aurivora-indian-regions.jpg",
+      "position": "0% 0%",
+      "alt": "Illustrative regional performance outfit."
+    },
+    "About page": {
+      "asset": null,
+      "note": "Text-only page; no image shown."
+    },
+    "Selection basket and product preview": {
+      "look0": {
+        "id": "look0",
+        "name": "Rajasthan — Bandhani",
+        "category": "Indian Heritage",
+        "description": "A colourful regional ensemble with traditional accents.",
+        "age": "13–17",
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "crop",
+        "position": "50% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative Rajasthani ghagra and turban styling"
+      },
+      "look1": {
+        "id": "look1",
+        "name": "Kerala — Kasavu",
+        "category": "Indian Heritage",
+        "description": "Ivory and gold inspired by Kerala’s graceful traditions.",
+        "age": "13–17",
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "crop",
+        "position": "100% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative Kerala ivory and gold Kasavu styling"
+      },
+      "look2": {
+        "id": "look2",
+        "name": "Punjab — Phulkari",
+        "category": "Indian Heritage",
+        "description": "Bright embroidered textures for a lively performance.",
+        "age": "",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/0/04/Photograph_of_a_Patiala_Punjabi_woman_in_Phulkari%2C_ca.1900.jpg",
+        "mode": "single",
+        "status": "licensed",
+        "credit": "Photograph of a Patiala Punjabi woman in Phulkari, c. 1900 — Public Domain Mark 1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Patiala_Punjabi_woman_in_Phulkari,_ca.1900.jpg",
+        "alt": "Archival photograph of a Punjabi woman wearing Phulkari"
+      },
+      "look3": {
+        "id": "look3",
+        "name": "Gujarat — Garba",
+        "category": "Indian Heritage",
+        "description": "Vibrant festive layers made for dance celebrations.",
+        "age": "13–17",
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "crop",
+        "position": "0% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative Gujarati Garba chaniya choli styling"
+      },
+      "look4": {
+        "id": "look4",
+        "name": "Maharashtra — Lavani",
+        "category": "Indian Heritage",
+        "description": "A stage ready regional look with classic ornaments.",
+        "age": "13–17",
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "crop",
+        "position": "100% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative Maharashtrian nauvari and pheta styling"
+      },
+      "look5": {
+        "id": "look5",
+        "name": "Tamil Nadu — Classical",
+        "category": "Indian Heritage",
+        "description": "Silk inspired dance attire and expressive details.",
+        "age": "13–17",
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "crop",
+        "position": "50% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative Tamil classical silk and temple jewellery styling"
+      },
+      "look6": {
+        "id": "look6",
+        "name": "West Bengal — Festive",
+        "category": "Indian Heritage",
+        "description": "A traditional celebration inspired ensemble.",
+        "age": "13–17",
+        "asset": "aurivora-indian-regions.jpg",
+        "mode": "crop",
+        "position": "50% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative Bengali red and white saree and dhoti styling"
+      },
+      "look7": {
+        "id": "look7",
+        "name": "Kashmir — Embroidered",
+        "category": "Indian Heritage",
+        "description": "A richly layered look inspired by regional craft.",
+        "age": "13–17",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Girl_in_Kashmiri_Folk_Dress-_Pheran.jpg/1280px-Girl_in_Kashmiri_Folk_Dress-_Pheran.jpg",
+        "mode": "single",
+        "status": "licensed",
+        "credit": "Girl in Kashmiri Folk Dress—Pheran by Shruti Sinha — CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Girl_in_Kashmiri_Folk_Dress-_Pheran.jpg",
+        "alt": "Photograph of a girl wearing a Kashmiri pheran"
+      },
+      "look8": {
+        "id": "look8",
+        "name": "Assam — Bihu",
+        "category": "Indian Heritage",
+        "description": "A Bihu-inspired look with Assamese textiles and dance styling.",
+        "age": "18–22",
+        "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bihu_Dance_-_Assamese_Traditional.jpg",
+        "mode": "single",
+        "status": "licensed",
+        "credit": "Bihu Dance—Assamese Traditional by Sanghamitra Bordoloi — CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bihu_Dance_-_Assamese_Traditional.jpg",
+        "alt": "Photograph of Assamese Bihu dance attire"
+      },
+      "look9": {
+        "id": "look9",
+        "name": "Northeast India — Festival",
+        "category": "Indian Heritage",
+        "description": "A regional edit for varied Northeast Indian cultural themes.",
+        "age": "",
+        "asset": "aurivora-northeast-india.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "A multi-image collection representing varied Northeast Indian cultural attire"
+      },
+      "look10": {
+        "id": "look10",
+        "name": "Spanish Flamenco",
+        "category": "International",
+        "description": "A dramatic red and black dance inspired look.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No verified Flamenco costume photograph is mapped yet."
+      },
+      "look11": {
+        "id": "look11",
+        "name": "Mexican Fiesta",
+        "category": "International",
+        "description": "Colourful celebration styling for international day.",
+        "age": "18–22",
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "crop",
+        "position": "100% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative Mexican folklórico styling"
+      },
+      "look12": {
+        "id": "look12",
+        "name": "Hawaiian Luau",
+        "category": "International",
+        "description": "Bright floral accents and island inspired styling.",
+        "age": "18–22",
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "crop",
+        "position": "100% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative Hawaiian floral celebration attire"
+      },
+      "look13": {
+        "id": "look13",
+        "name": "Japanese Festival",
+        "category": "International",
+        "description": "A kimono inspired illustrative cultural look.",
+        "age": "18–22",
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "crop",
+        "position": "0% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative Japanese festival kimono styling"
+      },
+      "look14": {
+        "id": "look14",
+        "name": "African Celebration",
+        "category": "International",
+        "description": "A vibrant print inspired ensemble for a global showcase.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "The broad “African” label is too general for a precise visual match. A specific culture and licensed photograph are needed."
+      },
+      "look15": {
+        "id": "look15",
+        "name": "Gulf Thobe and Abaya",
+        "category": "International",
+        "description": "Illustrative Gulf formal attire for a cultural showcase.",
+        "age": "18–22",
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "crop",
+        "position": "50% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative Gulf thobe and abaya styling"
+      },
+      "look16": {
+        "id": "look16",
+        "name": "Scottish Tartan",
+        "category": "International",
+        "description": "A classic tartan inspired look for cultural day.",
+        "age": "18–22",
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "crop",
+        "position": "50% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative Scottish tartan and kilt styling"
+      },
+      "look17": {
+        "id": "look17",
+        "name": "Bollywood Dance",
+        "category": "Dance & Music",
+        "description": "Bright performance wear with a joyful stage presence.",
+        "age": "18–22",
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "50% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative Bollywood-inspired stage dance styling"
+      },
+      "look18": {
+        "id": "look18",
+        "name": "Classical Dance",
+        "category": "Dance & Music",
+        "description": "Traditional inspired styling for graceful movement.",
+        "age": "18–22",
+        "asset": "https://images.pexels.com/photos/30481580/pexels-photo-30481580.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        "mode": "single",
+        "status": "licensed",
+        "credit": "Krishna Photography via Pexels",
+        "source": "https://www.pexels.com/photo/young-dancer-performing-traditional-indian-dance-30481580/",
+        "alt": "Licensed photograph of a classical Indian dancer"
+      },
+      "look19": {
+        "id": "look19",
+        "name": "Folk & Fusion",
+        "category": "Dance & Music",
+        "description": "Colourful looks that bring rhythms together.",
+        "age": "",
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "A collection of folk, Bollywood, salsa, Bhangra, hip-hop and contemporary dance looks"
+      },
+      "look20": {
+        "id": "look20",
+        "name": "Salsa",
+        "category": "Dance & Music",
+        "description": "A lively partnered dance inspired performance look.",
+        "age": "18–22",
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "50% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative salsa partner-dance styling"
+      },
+      "look21": {
+        "id": "look21",
+        "name": "Zumba Group Fitness",
+        "category": "Dance & Music",
+        "description": "Energetic contemporary styling for group movement.",
+        "age": "",
+        "asset": "aurivora-college-performers.jpg",
+        "mode": "crop",
+        "position": "50% 50%",
+        "status": "illustrative",
+        "alt": "College group fitness dance rehearsal in comfortable movement wear"
+      },
+      "look22": {
+        "id": "look22",
+        "name": "Mythological Stories",
+        "category": "Characters & Stories",
+        "description": "Ornate stage styling for timeless characters.",
+        "age": "8–12",
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "0% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative mythological stage characters"
+      },
+      "look23": {
+        "id": "look23",
+        "name": "Historical Personalities",
+        "category": "Characters & Stories",
+        "description": "Period inspired pieces for school presentations.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No verified historical character costume is mapped yet."
+      },
+      "look24": {
+        "id": "look24",
+        "name": "Freedom Fighters",
+        "category": "Characters & Stories",
+        "description": "Historical dress themes for national celebrations.",
+        "age": "",
+        "asset": "aurivora-teen-performers.jpg",
+        "mode": "crop",
+        "position": "50% 100%",
+        "status": "illustrative",
+        "alt": "School performers in tricolour Independence Day attire"
+      },
+      "look25": {
+        "id": "look25",
+        "name": "Explorer Character Costume",
+        "category": "Characters & Stories",
+        "description": "An explorer-inspired role-play outfit with a field vest and binoculars.",
+        "age": "8–12",
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "100% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative explorer outfit with binoculars"
+      },
+      "look26": {
+        "id": "look26",
+        "name": "Space Explorer Costume",
+        "category": "Creative Themes",
+        "description": "An astronaut-inspired costume for a space-themed presentation.",
+        "age": "8–12",
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "50% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative astronaut costume"
+      },
+      "look27": {
+        "id": "look27",
+        "name": "Environment Themes",
+        "category": "Creative Themes",
+        "description": "A nature-inspired look for a themed performance.",
+        "age": "8–12",
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "0% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative environment-themed costume with a globe"
+      },
+      "look28": {
+        "id": "look28",
+        "name": "Retro Disco",
+        "category": "Creative Themes",
+        "description": "A playful vintage-inspired stage look.",
+        "age": "13–17",
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "100% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative retro disco outfits"
+      },
+      "look29": {
+        "id": "look29",
+        "name": "Temple Jewellery Set",
+        "category": "Jewellery & Accessories",
+        "description": "Statement necklace and earring styling for stage.",
+        "age": "",
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "0% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative temple jewellery set photographed as a product arrangement"
+      },
+      "look30": {
+        "id": "look30",
+        "name": "Crowns & Headpieces",
+        "category": "Jewellery & Accessories",
+        "description": "Finishing touches to complete a character look.",
+        "age": "",
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "100% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative ornate crown and headpiece"
+      },
+      "look31": {
+        "id": "look31",
+        "name": "Regional Ornaments",
+        "category": "Jewellery & Accessories",
+        "description": "Traditional inspired jewellery and performance accents.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No close-up photograph of the named regional ornaments is mapped yet."
+      },
+      "look32": {
+        "id": "look32",
+        "name": "Turbans and Dupattas",
+        "category": "Jewellery & Accessories",
+        "description": "A turban and dupatta styling selection for performance outfits.",
+        "age": "",
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "50% 0%",
+        "status": "illustrative",
+        "alt": "Illustrative turban and embroidered dupatta product styling"
+      },
+      "look33": {
+        "id": "look33",
+        "name": "Teen Regional Folk Ensemble",
+        "category": "Indian Heritage",
+        "description": "Regional costume styling for older school performers.",
+        "age": "",
+        "asset": "aurivora-teen-performers.jpg",
+        "mode": "crop",
+        "position": "0% 0%",
+        "status": "illustrative",
+        "alt": "Teen performers in regional Indian folk costumes"
+      },
+      "look34": {
+        "id": "look34",
+        "name": "College Indian Ethnic Fusion",
+        "category": "Indian Heritage",
+        "description": "A contemporary regional-inspired look for college stages.",
+        "age": "",
+        "asset": "aurivora-college-performers.jpg",
+        "mode": "crop",
+        "position": "0% 0%",
+        "status": "illustrative",
+        "alt": "College ensemble performing in Indian ethnic fusion costumes"
+      },
+      "look35": {
+        "id": "look35",
+        "name": "Teen Mexican Folklorico",
+        "category": "International",
+        "description": "A colourful cultural performance look for teen groups.",
+        "age": "",
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "crop",
+        "position": "100% 0%",
+        "status": "illustrative",
+        "alt": "Young performers in Mexican folklórico costumes"
+      },
+      "look36": {
+        "id": "look36",
+        "name": "College Global Showcase",
+        "category": "International",
+        "description": "Young adult cultural costumes for college festivals.",
+        "age": "",
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "sheet",
+        "status": "illustrative",
+        "alt": "A collection of costumes from Japanese, Scottish, Mexican, Gulf, Hawaiian and Alpine cultural traditions"
+      },
+      "look37": {
+        "id": "look37",
+        "name": "Teen Contemporary Dance",
+        "category": "Dance & Music",
+        "description": "Movement-led stage styling for teen performers.",
+        "age": "",
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "100% 50%",
+        "status": "illustrative",
+        "alt": "Young performers in contemporary dance costumes"
+      },
+      "look38": {
+        "id": "look38",
+        "name": "College Fashion Show Fusion",
+        "category": "Creative Themes",
+        "description": "Runway-ready Indo-western styling for college events.",
+        "age": "18–22",
+        "asset": "aurivora-college-performers.jpg",
+        "mode": "crop",
+        "position": "100% 0%",
+        "status": "illustrative",
+        "alt": "College runway presentation styling"
+      },
+      "look39": {
+        "id": "look39",
+        "name": "Alpine Folk Dress",
+        "category": "International",
+        "description": "Illustrative dirndl and lederhosen styling for a Central European folk theme.",
+        "age": "18–22",
+        "asset": "aurivora-world-cultures.jpg",
+        "mode": "crop",
+        "position": "0% 100%",
+        "status": "illustrative",
+        "alt": "Illustrative Central European Alpine dirndl and lederhosen"
+      },
+      "look40": {
+        "id": "look40",
+        "name": "Western Classic",
+        "category": "International",
+        "description": "Classic Western looks for a school or college theme.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No image clearly matches the Western Classic costume label."
+      },
+      "look41": {
+        "id": "look41",
+        "name": "Folk Dance Ensemble",
+        "category": "Dance & Music",
+        "description": "Costume examples for folk dance groups.",
+        "age": "18–22",
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "0% 100%",
+        "status": "illustrative",
+        "alt": "Folk dance ensemble performing Bhangra"
+      },
+      "look42": {
+        "id": "look42",
+        "name": "Disco Group Looks",
+        "category": "Dance & Music",
+        "description": "Retro-inspired looks for disco and dance themes.",
+        "age": "18–22",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "The verified Retro Disco product already uses the available matching image; a distinct image for this item is pending."
+      },
+      "look43": {
+        "id": "look43",
+        "name": "Contemporary Dance",
+        "category": "Dance & Music",
+        "description": "Movement-friendly looks for contemporary performance.",
+        "age": "18–22",
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "100% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative contemporary dance movement and clothing"
+      },
+      "look44": {
+        "id": "look44",
+        "name": "Fusion Dance",
+        "category": "Dance & Music",
+        "description": "Blended regional and modern performance styling.",
+        "age": "",
+        "asset": "aurivora-college-performers.jpg",
+        "mode": "crop",
+        "position": "0% 0%",
+        "status": "illustrative",
+        "alt": "College group performing Indian ethnic fusion dance"
+      },
+      "look45": {
+        "id": "look45",
+        "name": "Zumba Performance Wear",
+        "category": "Dance & Music",
+        "description": "Comfortable performance looks for group movement.",
+        "age": "",
+        "asset": "aurivora-college-performers.jpg",
+        "mode": "crop",
+        "position": "50% 50%",
+        "status": "illustrative",
+        "alt": "Group fitness dancers in rehearsal clothing"
+      },
+      "look46": {
+        "id": "look46",
+        "name": "Hip Hop Dance",
+        "category": "Dance & Music",
+        "description": "Layered street-inspired styles for a dance crew.",
+        "age": "18–22",
+        "asset": "aurivora-dance-jewellery-themes.jpg",
+        "mode": "crop",
+        "position": "0% 50%",
+        "status": "illustrative",
+        "alt": "Illustrative hip-hop dance clothing and crew performance"
+      },
+      "look47": {
+        "id": "look47",
+        "name": "Fairy Tale Characters",
+        "category": "Characters & Stories",
+        "description": "Storybook looks for school performances.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No verified fairy-tale character photograph is mapped yet."
+      },
+      "look48": {
+        "id": "look48",
+        "name": "Superhero Characters",
+        "category": "Characters & Stories",
+        "description": "Imaginative character looks for theme events.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No verified superhero costume photograph is mapped yet."
+      },
+      "look49": {
+        "id": "look49",
+        "name": "Profession Costumes",
+        "category": "Characters & Stories",
+        "description": "Costume ideas for role-play and presentations.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "The profession costume category needs a specific role before a matching image can be selected."
+      },
+      "look50": {
+        "id": "look50",
+        "name": "Futuristic Themes",
+        "category": "Creative Themes",
+        "description": "Futuristic styling for a school or college showcase.",
+        "age": "",
+        "asset": "aurivora-accessories-characters-dance.jpg",
+        "mode": "crop",
+        "position": "50% 100%",
+        "status": "illustrative",
+        "alt": "Astronaut costume for a futuristic school theme"
+      },
+      "look51": {
+        "id": "look51",
+        "name": "Seasonal Celebrations",
+        "category": "Creative Themes",
+        "description": "Looks for seasonal stage programmes.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No verified seasonal celebration costume photograph is mapped yet."
+      },
+      "look52": {
+        "id": "look52",
+        "name": "School Theme Costumes",
+        "category": "Creative Themes",
+        "description": "Creative ideas for school theme events.",
+        "age": "",
+        "asset": "aurivora-teen-performers.jpg",
+        "mode": "crop",
+        "position": "50% 50%",
+        "status": "illustrative",
+        "alt": "School performers presenting a classroom drama"
+      },
+      "look53": {
+        "id": "look53",
+        "name": "Antique Jewellery Set",
+        "category": "Jewellery & Accessories",
+        "description": "Antique-inspired stage jewellery styling.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No photo shows the named antique jewellery as the primary subject."
+      },
+      "look54": {
+        "id": "look54",
+        "name": "Bangles Set",
+        "category": "Jewellery & Accessories",
+        "description": "Bangles to complete a performance look.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No close-up image shows bangles as the primary subject."
+      },
+      "look55": {
+        "id": "look55",
+        "name": "Necklace Set",
+        "category": "Jewellery & Accessories",
+        "description": "Necklace styling for cultural stage outfits.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No close-up image shows a necklace set as the primary subject."
+      },
+      "look56": {
+        "id": "look56",
+        "name": "Earrings Set",
+        "category": "Jewellery & Accessories",
+        "description": "Earring examples for performance looks.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No close-up image shows earrings as the primary subject."
+      },
+      "look57": {
+        "id": "look57",
+        "name": "Anklets",
+        "category": "Jewellery & Accessories",
+        "description": "Anklets for dance and cultural styling.",
+        "age": "",
+        "asset": null,
+        "mode": "pending",
+        "status": "pending",
+        "reason": "No close-up image shows anklets as the primary subject."
+      }
+    }
+  }
+}
